@@ -75,6 +75,7 @@
 
 <footer>
     <p>&copy; 2024 Simple Homepage. All rights reserved.</p>
+    <p>This is addtional sample</p>
 </footer>
 
 </body>
